@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AniTracker - Discover Amazing Anime</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="background-animation" id="backgroundAnimation"></div>
+
+  <header class="appbar">
+    <h1>🎌 AniTracker</h1>
+    <nav>
+      <a href="index.html" class="nav-btn active">🔍 Search</a>
+      <a href="#" class="nav-btn" id="gotoWatchlist">📺 Watchlist</a>
+      <a href="recommendation.html" class="nav-btn">⭐ Top Anime</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- SEARCH SECTION AT THE TOP -->
+    <section class="hero-section search-hero">
+      <div class="search-container">
+        <h1 class="hero-title">Discover Your Next Adventure</h1>
+        <p class="hero-subtitle">Search through thousands of amazing anime titles</p>
+        
+        <div class="search-box">
+          <input type="text" id="q" class="search-input" placeholder="What anime are you looking for?">
+          <button id="searchBtn" class="search-btn">🎯 Search Anime</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- RESULTS SECTION BELOW SEARCH -->
+    <section class="results-section">
+      <p id="status" class="status-message"></p>
+      <div id="results" class="grid"></div>
+    </section>
+  </main>
+
+  <button class="fab" onclick="scrollToTop()">↑</button>
+
+  <script src="index.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      document.getElementById('q').focus();
+    });
+
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

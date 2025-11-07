@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Watchlist - AniTracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="appbar">
+    <h1>🎌 My Watchlist</h1>
+    <nav>
+      <a href="#" class="nav-btn" onclick="window.close()">← Back</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- ADD FILTER BUTTONS -->
+    <div class="filter-section">
+      <button class="filter-btn active" data-filter="all">All Anime</button>
+      <button class="filter-btn" data-filter="planning">Planning</button>
+      <button class="filter-btn" data-filter="watching">Watching</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+      <button class="filter-btn" data-filter="dropped">Dropped</button>
+    </div>
+
+    <div id="watchlistContainer">
+      <table class="table" id="watchlistTable">
+        <thead>
+          <tr>
+            <th>Anime</th>
+            <th>Status</th>
+            <th>Progress</th>
+            <th>Your Review</th>
+            <th>Score</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="watchlistBody">
+          <tr>
+            <td colspan="6" class="loading">Loading watchlist...</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <script src="watchlist.js"></script>
+</body>
+</html>

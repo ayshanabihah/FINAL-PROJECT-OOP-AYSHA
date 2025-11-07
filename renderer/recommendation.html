@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Top Anime - AniTracker</title>
+  <link rel="stylesheet" href="style.css">
+ 
+</head>
+<body>
+  <div class="background-animation" id="backgroundAnimation"></div>
+
+  <header class="appbar">
+    <h1>🎌 Top Anime</h1>
+    <nav>
+      <a href="index.html" class="nav-btn">🔍 Search</a>
+      <a href="#" class="nav-btn" id="gotoWatchlistFromRec">📺 Watchlist</a>
+      <a href="recommendation.html" class="nav-btn active">⭐ Top Anime</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero-section top-anime-hero">
+      <h1 class="hero-title">Top Rated Anime</h1>
+      <p class="hero-subtitle">Discover the most popular and highly-rated anime</p>
+    </section>
+
+    <section class="results-section">
+      <h2 class="section-title">Community Favorites</h2>
+      <div id="topAnime" class="grid">
+        <div class="loading-spinner"></div>
+      </div>
+    </section>
+  </main>
+
+  <button class="fab" onclick="scrollToTop()">↑</button>
+
+  <script src="recommendation.js"></script>
+  <script>
+    function scrollToTop() {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>
